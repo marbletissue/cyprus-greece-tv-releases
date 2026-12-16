@@ -1,6 +1,6 @@
 {
- "versionCode": 5,
- "versionName": "1.4",
+ "versionCode": 6,
+ "versionName": "1.5",
  "apk": "CyprusGreeceTV.apk",
- "notes": "Adds automatic update checks."
+ "notes": "Fixes the clipped border around the selected channel, moves Add/Remove Favourite into the Menu button while watching, and fixes logos that showed 'Content not viewable in your region'."
 }
