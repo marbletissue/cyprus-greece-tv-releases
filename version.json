@@ -1,6 +1,6 @@
 {
- "versionCode": 7,
- "versionName": "1.6",
+ "versionCode": 8,
+ "versionName": "1.7",
  "apk": "CyprusGreeceTV.apk",
- "notes": "Home screen: Play/Pause now plays the selected channel, Menu adds/removes a favourite, and holding OK refreshes the streams. While watching: Play/Pause pauses on the current picture; press it again to go back to live."
+ "notes": "Fixes the highlight disappearing when scrolling quickly through channels, and improves the app's icon on the Fire TV home screen."
 }
