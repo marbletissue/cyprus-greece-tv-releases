@@ -1,6 +1,6 @@
 {
- "versionCode": 9,
- "versionName": "1.8",
+ "versionCode": 10,
+ "versionName": "1.9",
  "apk": "CyprusGreeceTV.apk",
- "notes": "Fixes the channel highlight disappearing when moving through the rows."
+ "notes": "More accurate status dots: green now means the channel really plays. New purple dot for channels that only play in another player app such as VLC (ERT Cosmos, ERT News, Hellenic Parliament TV, Blue Sky TV). Refresh has a 60-second cool-down. Holding Menu adds/removes a favourite only once per press. Icon tweak for the Fire TV home screen."
 }
