@@ -1,6 +1,6 @@
 {
- "versionCode": 8,
- "versionName": "1.7",
+ "versionCode": 9,
+ "versionName": "1.8",
  "apk": "CyprusGreeceTV.apk",
- "notes": "Fixes the highlight disappearing when scrolling quickly through channels, and improves the app's icon on the Fire TV home screen."
+ "notes": "Fixes the channel highlight disappearing when moving through the rows."
 }
