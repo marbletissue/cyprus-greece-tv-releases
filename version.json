@@ -1,6 +1,6 @@
 {
- "versionCode": 6,
- "versionName": "1.5",
+ "versionCode": 7,
+ "versionName": "1.6",
  "apk": "CyprusGreeceTV.apk",
- "notes": "Fixes the clipped border around the selected channel, moves Add/Remove Favourite into the Menu button while watching, and fixes logos that showed 'Content not viewable in your region'."
+ "notes": "Home screen: Play/Pause now plays the selected channel, Menu adds/removes a favourite, and holding OK refreshes the streams. While watching: Play/Pause pauses on the current picture; press it again to go back to live."
 }
