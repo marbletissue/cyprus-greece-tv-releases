@@ -1,6 +1,6 @@
 {
- "versionCode": 12,
- "versionName": "1.11",
+ "versionCode": 13,
+ "versionName": "1.12",
  "apk": "CyprusGreeceTV.apk",
- "notes": "Fixes the hint bar being cut off at the bottom of the screen; everything now fits on one screen. Shows the app version next to the title."
+ "notes": "The hint bar now always sits below the channel rows and comes into view when you move down to the Greece row."
 }
