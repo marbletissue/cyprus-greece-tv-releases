@@ -1,6 +1,6 @@
 {
- "versionCode": 13,
- "versionName": "1.12",
+ "versionCode": 14,
+ "versionName": "1.13",
  "apk": "CyprusGreeceTV.apk",
- "notes": "The hint bar now always sits below the channel rows and comes into view when you move down to the Greece row."
+ "notes": "19 new channels (75 in total), including RIK 1/2/HD and ANT1 for viewers in Cyprus and Greece. Backup streams for several channels. DASH streams open in VLC."
 }
