@@ -1,6 +1,6 @@
 {
- "versionCode": 19,
- "versionName": "1.18",
+ "versionCode": 20,
+ "versionName": "1.19",
  "apk": "CyprusGreeceTV.apk",
- "notes": "Naftemporiki TV and Star Kentrikis Elladas now play in the app instead of VLC. ERT Kids no longer marked region-locked."
+ "notes": "New internal app name (tv.cygr.tv) so the Fire TV makes a fresh app icon. Install through Downloader; set up favourites and Surfshark again."
 }
