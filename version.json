@@ -1,6 +1,6 @@
 {
- "versionCode": 17,
- "versionName": "1.16",
+ "versionCode": 18,
+ "versionName": "1.17",
  "apk": "CyprusGreeceTV.apk",
- "notes": "Fixes 'Handshake failed' in the Surfshark test, clearer Surfshark error messages, darker Surfshark settings box. Removed channels that no longer work (Alfa Sport, City Channel, Vouli TV Cyprus) and dead RIK backup addresses."
+ "notes": "Surfshark connection fix (secure link to channel servers now goes through the Surfshark tunnel). Refresh also checks for app updates."
 }
