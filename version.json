@@ -1,6 +1,6 @@
 {
- "versionCode": 21,
- "versionName": "1.20",
+ "versionCode": 22,
+ "versionName": "1.21",
  "apk": "CyprusGreeceTV.apk",
- "notes": "App code now fully under the new name (tv.cygr.tv) so the Fire TV adds it to the app library. Install fresh through Downloader."
+ "notes": "⚙ VPN settings with a tick box for region-locked channels. Backs up favourites and VPN settings (allow storage access when asked). Reconnects frozen streams automatically. Channel list updates without a new app version."
 }

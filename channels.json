@@ -1,0 +1,661 @@
+[
+ {
+  "country": "cy",
+  "name": "ANT1 Cyprus",
+  "urls": [
+   "https://l2.cloudskep.com/ant1cm2/abr/playlist.m3u8"
+  ],
+  "logo": "https://i.imgur.com/2KAObBt.png",
+  "asset": "logos/ant1_cyprus.png"
+ },
+ {
+  "country": "cy",
+  "name": "ERT Cosmos Cyprus",
+  "urls": [
+   "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos_Cyprus/default/index.mpd"
+  ],
+  "logo": "",
+  "asset": ""
+ },
+ {
+  "country": "cy",
+  "name": "Omega Channel",
+  "urls": [
+   "https://l1.cloudskep.com/omegatv/omcy/playlist.m3u8"
+  ],
+  "logo": "https://i.ibb.co/QrSzNn6/31087.png",
+  "asset": ""
+ },
+ {
+  "country": "cy",
+  "name": "RIK 1",
+  "urls": [
+   "https://l6.cloudskep.com/rikct/rik1/playlist.m3u8"
+  ],
+  "logo": "https://i.imgur.com/31eq4lS.png",
+  "asset": "",
+  "geo": true
+ },
+ {
+  "country": "cy",
+  "name": "RIK 2",
+  "urls": [
+   "https://l6.cloudskep.com/rikct/rik2/playlist.m3u8"
+  ],
+  "logo": "https://i.imgur.com/EZUDmtI.png",
+  "asset": "",
+  "geo": true
+ },
+ {
+  "country": "cy",
+  "name": "RIK HD",
+  "urls": [
+   "https://l6.cloudskep.com/rikct/rikhd/playlist.m3u8"
+  ],
+  "logo": "https://i.imgur.com/xQnHaPy.png",
+  "asset": "",
+  "geo": true
+ },
+ {
+  "country": "cy",
+  "name": "RIK Sat",
+  "urls": [
+   "https://l3.cloudskep.com/cybcsat/abr/playlist.m3u8"
+  ],
+  "logo": "https://i.imgur.com/BIKwFhD.png",
+  "asset": ""
+ },
+ {
+  "country": "cy",
+  "name": "Sigma TV",
+  "urls": [
+   "https://sl2.sigmatv.com/hls/live.m3u8"
+  ],
+  "logo": "https://i.imgur.com/DXKx102.png",
+  "asset": ""
+ },
+ {
+  "country": "gr",
+  "name": "4E",
+  "urls": [
+   "http://eu2.tv4e.gr:1935/live/myStream.sdp/playlist.m3u8",
+   "http://eu2.tv4e.gr:554/live/smil:myStream.sdp.smil/playlist.m3u8"
+  ],
+  "logo": "https://i.imgur.com/Na0UCV7.png",
+  "asset": "logos/4e.png"
+ },
+ {
+  "country": "gr",
+  "name": "Acheloos TV",
+  "urls": [
+   "https://acheloostv.streamings.gr/live/stream/index.m3u8"
+  ],
+  "logo": "https://i.imgur.com/5SVMxcu.png",
+  "asset": "logos/acheloos_tv.png"
+ },
+ {
+  "country": "gr",
+  "name": "Action 24",
+  "urls": [
+   "https://actionlive.siliconweb.com/actionabr/actiontv/playlist.m3u8"
+  ],
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/8/88/Action24-logo-small.png",
+  "asset": "logos/action_24.png"
+ },
+ {
+  "country": "gr",
+  "name": "Aeolos TV",
+  "urls": [
+   "https://cdn.istoikona.com/aeolostv/live/playlist.m3u8"
+  ],
+  "logo": "https://i.imgur.com/4G9VvUg.png",
+  "asset": "logos/aeolos_tv.png"
+ },
+ {
+  "country": "gr",
+  "name": "Aigaio TV",
+  "urls": [
+   "https://fr.crystalweb.net:1936/aigaiotv/aigaiotv/playlist.m3u8"
+  ],
+  "logo": "https://i.imgur.com/7LfuDJi.png",
+  "asset": ""
+ },
+ {
+  "country": "gr",
+  "name": "Alert TV",
+  "urls": [
+   "https://itv.streams.ovh/ALEERT/ALEERT/playlist.m3u8"
+  ],
+  "logo": "https://i.imgur.com/xqa87lG.png",
+  "asset": "logos/alert_tv.png"
+ },
+ {
+  "country": "gr",
+  "name": "Alfa Dramas",
+  "urls": [
+   "https://av.hellasnet.tv/rst/alf/index.m3u8"
+  ],
+  "logo": "https://i.imgur.com/wnVEvRM.png",
+  "asset": ""
+ },
+ {
+  "country": "gr",
+  "name": "Alpha TV",
+  "urls": [
+   "https://alphatvlive2.siliconweb.com/alphatvlive/live_abr/playlist.m3u8"
+  ],
+  "logo": "https://i.imgur.com/6twzd38.png",
+  "asset": "logos/alpha_tv.png"
+ },
+ {
+  "country": "gr",
+  "name": "ANT1",
+  "urls": [
+   "https://mcdn.antennaplus.gr/live/media0/Ant1/HLS/Ant1.m3u8"
+  ],
+  "logo": "https://i.imgur.com/ItxKvVS.png",
+  "asset": "logos/ant1.png",
+  "geo": true
+ },
+ {
+  "country": "gr",
+  "name": "Astra TV",
+  "urls": [
+   "https://server.gointernet.gr/live/livestream.m3u8"
+  ],
+  "logo": "https://i.imgur.com/oYRPfZm.png",
+  "asset": "logos/astra_tv.png"
+ },
+ {
+  "country": "gr",
+  "name": "Best TV",
+  "urls": [
+   "https://push-int.siliconweb.com/bestTV/stream/playlist.m3u8"
+  ],
+  "logo": "https://i.imgur.com/AeeeDUc.png",
+  "asset": "logos/best_tv.png"
+ },
+ {
+  "country": "gr",
+  "name": "Blue Sky TV",
+  "urls": [
+   "https://cdn5.smart-tv-data.com/bluesky/bluesky-live/playlist.m3u8"
+  ],
+  "logo": "https://i.imgur.com/C9CormG.png",
+  "asset": "logos/blue_sky_tv.png"
+ },
+ {
+  "country": "gr",
+  "name": "Center TV",
+  "urls": [
+   "https://eu1.streams.gr:8081/centertv/index.m3u8"
+  ],
+  "logo": "https://i.imgur.com/52JW71Q.png",
+  "asset": "logos/center_tv.png"
+ },
+ {
+  "country": "gr",
+  "name": "Channel 8",
+  "urls": [
+   "https://gra1.crystalweb.net:1936/channel8/channel8/playlist.m3u8"
+  ],
+  "logo": "https://www.channel8.gr/img/channel8.png",
+  "asset": ""
+ },
+ {
+  "country": "gr",
+  "name": "Choice",
+  "urls": [
+   "https://eu1.streams.gr:8081/choicetv/index.m3u8"
+  ],
+  "logo": "https://i.imgur.com/m7gb941.png",
+  "asset": ""
+ },
+ {
+  "country": "gr",
+  "name": "Corfu Channel",
+  "urls": [
+   "https://itv.streams.ovh:1936/corfuchannel/corfuchannel/playlist.m3u8"
+  ],
+  "logo": "https://i.imgur.com/EFL1Tjg.png",
+  "asset": "logos/corfu_channel.png"
+ },
+ {
+  "country": "gr",
+  "name": "DELTA TV",
+  "urls": [
+   "http://81.171.10.42:554/liveD/DStream.sdp/playlist.m3u8"
+  ],
+  "logo": "https://i.ibb.co/Nt79gnx/319386123-3050873715211949-6691293256713061450-n-1024x752.png",
+  "asset": "logos/delta_tv.png"
+ },
+ {
+  "country": "gr",
+  "name": "Ecclesia TV",
+  "urls": [
+   "https://liveopen.siliconweb.com/openTvLive/openEcclessia/playlist.m3u8"
+  ],
+  "logo": "https://i.imgur.com/QQSSMZx.png",
+  "asset": ""
+ },
+ {
+  "country": "gr",
+  "name": "Egnatia TV",
+  "urls": [
+   "https://video.streams.ovh:1936/egnatiatv/egnatiatv/index.m3u8"
+  ],
+  "logo": "https://i.imgur.com/zuyYIca.png",
+  "asset": "logos/egnatia_tv.png"
+ },
+ {
+  "country": "gr",
+  "name": "ENA Channel",
+  "urls": [
+   "https://cdn5.smart-tv-data.com/ena/ena_channel/playlist.m3u8"
+  ],
+  "logo": "https://i.imgur.com/3g3yjAq.png",
+  "asset": "logos/ena_channel.png"
+ },
+ {
+  "country": "gr",
+  "name": "Epiloges TV",
+  "urls": [
+   "https://gra1.crystalweb.net:1936/epilogestv/epilogestv/playlist.m3u8"
+  ],
+  "logo": "https://i.imgur.com/3S4P7ob.png",
+  "asset": "logos/epiloges_tv.png"
+ },
+ {
+  "country": "gr",
+  "name": "Epirus TV1",
+  "urls": [
+   "https://rtmp.win:3929/live/epiruslive.m3u8"
+  ],
+  "logo": "https://i.imgur.com/nYVqhu8.png",
+  "asset": "logos/epirus_tv1.png"
+ },
+ {
+  "country": "gr",
+  "name": "Epsilon TV",
+  "urls": [
+   "https://neon.streams.gr:8081/epsilontv/index.m3u8"
+  ],
+  "logo": "https://i.imgur.com/ZiiPNf6.png",
+  "asset": "logos/epsilon_tv.png"
+ },
+ {
+  "country": "gr",
+  "name": "ERT Cosmos",
+  "urls": [
+   "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.m3u8",
+   "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.mpd"
+  ],
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/ERT_Cosmos_Logo_2026.svg/960px-ERT_Cosmos_Logo_2026.svg.png",
+  "asset": ""
+ },
+ {
+  "country": "gr",
+  "name": "ERT Kids",
+  "urls": [
+   "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTKids/default/index.mpd"
+  ],
+  "logo": "https://i.imgur.com/XkSR66q.png",
+  "asset": "logos/ert_kids.png"
+ },
+ {
+  "country": "gr",
+  "name": "ERT News",
+  "urls": [
+   "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.m3u8"
+  ],
+  "logo": "https://i.imgur.com/HXbsPfB.png",
+  "asset": "logos/ert_news.png"
+ },
+ {
+  "country": "gr",
+  "name": "Euro TV",
+  "urls": [
+   "https://183.giatvcdn.com/ssh101/ssh101/eurotvlive/playlist.m3u8"
+  ],
+  "logo": "https://www.eurotv.gr/assets/logo-dark-96.webp",
+  "asset": ""
+ },
+ {
+  "country": "gr",
+  "name": "Extra ProNews",
+  "urls": [
+   "http://62.1.176.18:8888/extra/index.m3u8"
+  ],
+  "logo": "https://www.extra3.tv/wp-content/uploads/2017/02/extra_logo.png",
+  "asset": "logos/extra_pronews.png"
+ },
+ {
+  "country": "gr",
+  "name": "Faros TV2",
+  "urls": [
+   "https://s1.cystream.net/live/faros2/playlist.m3u8"
+  ],
+  "logo": "https://i.imgur.com/7xtz1Jo.png",
+  "asset": ""
+ },
+ {
+  "country": "gr",
+  "name": "Gnomi TV",
+  "urls": [
+   "https://live.streams.ovh:8081/gnomitv/index.m3u8"
+  ],
+  "logo": "https://i.ibb.co/ZNCXr79/gnomi-logo.png",
+  "asset": "logos/gnomi_tv.png"
+ },
+ {
+  "country": "gr",
+  "name": "Groovy TV",
+  "urls": [
+   "http://web.onair-radio.eu:1935/groovytv/groovytv/playlist.m3u8"
+  ],
+  "logo": "https://i.imgur.com/ZYNQuf1.png",
+  "asset": ""
+ },
+ {
+  "country": "gr",
+  "name": "Hellenic Parliament TV",
+  "urls": [
+   "https://ert-ucdn.broadpeak-aas.com/bpk-tv/VOULITV/default/index.m3u8",
+   "https://streamer-cache.grnet.gr/parliament/parltv.sdp/master.m3u8"
+  ],
+  "logo": "https://i.imgur.com/o2cvqv3.png",
+  "asset": "logos/hellenic_parliament_tv.png"
+ },
+ {
+  "country": "gr",
+  "name": "High TV",
+  "urls": [
+   "http://live.streams.ovh:1935/hightv/hightv/playlist.m3u8"
+  ],
+  "logo": "https://i.imgur.com/8gHuwt7.png",
+  "asset": "logos/high_tv.png"
+ },
+ {
+  "country": "gr",
+  "name": "Hlektra TV",
+  "urls": [
+   "https://183.giatvcdn.com/giatv/giatv-hlektratv/hlektratv/playlist.m3u8"
+  ],
+  "logo": "https://i.imgur.com/sbgWQEo.jpg",
+  "asset": ""
+ },
+ {
+  "country": "gr",
+  "name": "Ionian TV",
+  "urls": [
+   "https://stream.ioniantv.gr/ionian/live_abr/playlist.m3u8",
+   "http://stream.ioniantv.gr:8081/ionian/live/playlist.m3u8"
+  ],
+  "logo": "https://i.imgur.com/JILN3kS.png",
+  "asset": ""
+ },
+ {
+  "country": "gr",
+  "name": "Kontra Channel",
+  "urls": [
+   "https://kontralive.siliconweb.com/live/kontratv/playlist.m3u8"
+  ],
+  "logo": "https://kontrachannel.gr/wp-content/uploads/2026/09/kontrachannel24.png",
+  "asset": "logos/kontra_channel.png"
+ },
+ {
+  "country": "gr",
+  "name": "Kos TV",
+  "urls": [
+   "https://eu1.streams.gr:8081/kostv/index.m3u8"
+  ],
+  "logo": "https://i.imgur.com/bdJnQ1W.png",
+  "asset": "logos/kos_tv.png"
+ },
+ {
+  "country": "gr",
+  "name": "Kriti TV",
+  "urls": [
+   "https://cretetvlive.siliconweb.com/cretetv/liveabr/playlist.m3u8"
+  ],
+  "logo": "https://i.imgur.com/X7jKwYl.png",
+  "asset": "logos/kriti_tv.png"
+ },
+ {
+  "country": "gr",
+  "name": "Lepanto TV",
+  "urls": [
+   "https://fr.crystalweb.net:1936/lepantotv/lepantotv/playlist.m3u8"
+  ],
+  "logo": "https://static-media.streema.com/media/cache/52/5e/525e3ae49d881cb702f2d4156b3c14a3.jpg",
+  "asset": "logos/lepanto_tv.png"
+ },
+ {
+  "country": "gr",
+  "name": "Mega News",
+  "urls": [
+   "https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8"
+  ],
+  "logo": "https://i.imgur.com/Z3k7iA0.png",
+  "asset": ""
+ },
+ {
+  "country": "gr",
+  "name": "Mesogeios TV",
+  "urls": [
+   "https://rtmp.win:3793/live/mesogeiostvlive.m3u8"
+  ],
+  "logo": "https://i.imgur.com/KX5olay.png",
+  "asset": "logos/mesogeios_tv.png"
+ },
+ {
+  "country": "gr",
+  "name": "Naftemporiki TV",
+  "urls": [
+   "https://telmaco.ascdn.broadpeak.io/nafteboriki/default/index.m3u8"
+  ],
+  "logo": "https://i.imgur.com/9OFdMud.png",
+  "asset": ""
+ },
+ {
+  "country": "gr",
+  "name": "Nea TV",
+  "urls": [
+   "https://live.neatv.gr:8888/hls/neatv.m3u8",
+   "https://live.neatv.gr:8888/hls/neatv_high/index.m3u8"
+  ],
+  "logo": "https://i.imgur.com/nvNW8G7.png",
+  "asset": ""
+ },
+ {
+  "country": "gr",
+  "name": "Notioi TV",
+  "urls": [
+   "https://srv.streamserver.gr:3451/stream/play.m3u8"
+  ],
+  "logo": "https://i.imgur.com/Nq00n8h.png",
+  "asset": ""
+ },
+ {
+  "country": "gr",
+  "name": "One Channel",
+  "urls": [
+   "https://onechannel.siliconweb.com/one/stream/chunks.m3u8"
+  ],
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/3/37/One_Channel_Logo_2019.png",
+  "asset": ""
+ },
+ {
+  "country": "gr",
+  "name": "Open TV",
+  "urls": [
+   "https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8"
+  ],
+  "logo": "https://upload.wikimedia.org/wikipedia/el/thumb/e/e5/Open_TV_logo.png/960px-Open_TV_logo.png",
+  "asset": "logos/open_tv.png"
+ },
+ {
+  "country": "gr",
+  "name": "Pella TV",
+  "urls": [
+   "https://video.streams.ovh:1936/pellatv/pellatv/master.m3u8"
+  ],
+  "logo": "https://i.imgur.com/JnDXKZo.png",
+  "asset": "logos/pella_tv.png"
+ },
+ {
+  "country": "gr",
+  "name": "Pronews TV",
+  "urls": [
+   "https://pro.free.hr:3887/live/pronewslive.m3u8"
+  ],
+  "logo": "https://i.ibb.co/zGQpM3Y/download-7.png",
+  "asset": ""
+ },
+ {
+  "country": "gr",
+  "name": "Samiaki TV",
+  "urls": [
+   "http://live.cast-control.eu:1935/samiaki/samiaki/playlist.m3u8"
+  ],
+  "logo": "https://i.imgur.com/9Pf1we6.png",
+  "asset": "logos/samiaki_tv.png"
+ },
+ {
+  "country": "gr",
+  "name": "Skai TV",
+  "urls": [
+   "https://skai-live-back.siliconweb.com/media/cambria4/index.m3u8"
+  ],
+  "logo": "https://i.imgur.com/mrKRFnf.png",
+  "asset": "logos/skai_tv.png"
+ },
+ {
+  "country": "gr",
+  "name": "Star Channel",
+  "urls": [
+   "https://livestar.siliconweb.com/starvod/star4/star4.m3u8"
+  ],
+  "logo": "https://i.imgur.com/6NUpxhr.png",
+  "asset": "logos/star_channel.png"
+ },
+ {
+  "country": "gr",
+  "name": "Star Channel International",
+  "urls": [
+   "https://livestar.siliconweb.com/starvod/star_int/star_int.m3u8",
+   "https://livestar.siliconweb.com/starvod/star_int/star_inthd.m3u8"
+  ],
+  "logo": "https://i.imgur.com/6NUpxhr.png",
+  "asset": "logos/star_channel_international.png"
+ },
+ {
+  "country": "gr",
+  "name": "Star Kentrikis Elladas",
+  "urls": [
+   "https://telmaco-cdn.akamaized.net/starcgr/default/index.m3u8"
+  ],
+  "logo": "https://i.imgur.com/ZBt6beo.png",
+  "asset": "logos/star_kentrikis_elladas.png"
+ },
+ {
+  "country": "gr",
+  "name": "Syros TV1",
+  "urls": [
+   "https://eco.streams.ovh:1936/syrostv1/syrostv1/playlist.m3u8"
+  ],
+  "logo": "https://i.imgur.com/arQe5qS.png",
+  "asset": "logos/syros_tv1.png"
+ },
+ {
+  "country": "gr",
+  "name": "Telekriti",
+  "urls": [
+   "https://neon.streams.gr:8081/telekriti/index.m3u8"
+  ],
+  "logo": "https://telekriti.com/wp-content/uploads/2023/08/NEW-LOGO-7c-300x50.png",
+  "asset": ""
+ },
+ {
+  "country": "gr",
+  "name": "Thraki Net TV",
+  "urls": [
+   "https://cdn.onestreaming.com/thrakinettv/thrakinettv/playlist.m3u8"
+  ],
+  "logo": "https://i.imgur.com/3ITSnqT.png",
+  "asset": "logos/thraki_net_tv.png"
+ },
+ {
+  "country": "gr",
+  "name": "Top Channel",
+  "urls": [
+   "https://fr.crystalweb.net:1936/topchannel/topchannel/playlist.m3u8"
+  ],
+  "logo": "https://i.imgur.com/SfV2gJg.png",
+  "asset": "logos/top_channel.png"
+ },
+ {
+  "country": "gr",
+  "name": "TRT",
+  "urls": [
+   "https://av.hellasnet.tv/rst/trt/main_stream.m3u8"
+  ],
+  "logo": "https://i.imgur.com/g0jPOcC.png",
+  "asset": "logos/trt.png"
+ },
+ {
+  "country": "gr",
+  "name": "TV 100",
+  "urls": [
+   "https://gwebstream.net/hls/master.m3u8"
+  ],
+  "logo": "https://i.imgur.com/OBH2DfE.png",
+  "asset": "logos/tv_100.png"
+ },
+ {
+  "country": "gr",
+  "name": "TV Creta",
+  "urls": [
+   "https://live.streams.ovh/tvcreta/tvcreta/chunklist.m3u8",
+   "http://live.streams.ovh:1935/tvcreta/tvcreta/playlist.m3u8"
+  ],
+  "logo": "https://i.imgur.com/CpIeJyt.png",
+  "asset": "logos/tv_creta.png"
+ },
+ {
+  "country": "gr",
+  "name": "TV Rodopi",
+  "urls": [
+   "https://fr.crystalweb.net:1936/tvrodopi/tvrodopi/playlist.m3u8"
+  ],
+  "logo": "https://i.imgur.com/1u9a6G7.png",
+  "asset": "logos/tv_rodopi.png"
+ },
+ {
+  "country": "gr",
+  "name": "Vergina TV",
+  "urls": [
+   "https://verginanews.gr:8443/hls_live/stream1.m3u8"
+  ],
+  "logo": "https://i.imgur.com/abQmFoH.png",
+  "asset": "logos/vergina_tv.png"
+ },
+ {
+  "country": "gr",
+  "name": "Xplore",
+  "urls": [
+   "http://web.onair-radio.eu:1935/explorecy/explorecy/playlist.m3u8"
+  ],
+  "logo": "https://i.imgur.com/8oy62fX.png",
+  "asset": ""
+ },
+ {
+  "country": "gr",
+  "name": "Zougla TV",
+  "urls": [
+   "https://zouglacam-mdc-secure.akamaized.net/zouglalive/backup/playlist.m3u8"
+  ],
+  "logo": "https://i.imgur.com/AmW9d6H.jpg",
+  "asset": ""
+ }
+]
