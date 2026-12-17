@@ -1,6 +1,6 @@
 {
- "versionCode": 18,
- "versionName": "1.17",
+ "versionCode": 19,
+ "versionName": "1.18",
  "apk": "CyprusGreeceTV.apk",
- "notes": "Surfshark connection fix (secure link to channel servers now goes through the Surfshark tunnel). Refresh also checks for app updates."
+ "notes": "Naftemporiki TV and Star Kentrikis Elladas now play in the app instead of VLC. ERT Kids no longer marked region-locked."
 }
