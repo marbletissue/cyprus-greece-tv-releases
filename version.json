@@ -1,6 +1,6 @@
 {
- "versionCode": 14,
- "versionName": "1.13",
+ "versionCode": 15,
+ "versionName": "1.14",
  "apk": "CyprusGreeceTV.apk",
- "notes": "19 new channels (75 in total), including RIK 1/2/HD and ANT1 for viewers in Cyprus and Greece. Backup streams for several channels. DASH streams open in VLC."
+ "notes": "New orange 'region-locked' status for channels only available in Greece or Cyprus, with a prompt to connect Surfshark. Streams re-check automatically when your connection changes (e.g. VPN on/off)."
 }
