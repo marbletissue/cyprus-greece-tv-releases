@@ -1,6 +1,6 @@
 {
- "versionCode": 11,
- "versionName": "1.10",
+ "versionCode": 12,
+ "versionName": "1.11",
  "apk": "CyprusGreeceTV.apk",
- "notes": "Refresh now only via the Refresh button, which also shows when streams were last checked. Status counts (online / opens in VLC player / offline) under Refresh. New hint bar at the bottom of the home screen. Clearer message box in the player for channels that need another app."
+ "notes": "Fixes the hint bar being cut off at the bottom of the screen; everything now fits on one screen. Shows the app version next to the title."
 }
