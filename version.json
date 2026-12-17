@@ -1,6 +1,6 @@
 {
- "versionCode": 16,
- "versionName": "1.15",
+ "versionCode": 17,
+ "versionName": "1.16",
  "apk": "CyprusGreeceTV.apk",
- "notes": "New Surfshark option: region-locked channels can play through Surfshark's Greek or Cypriot servers, set up from the new Surfshark button on the home screen."
+ "notes": "Fixes 'Handshake failed' in the Surfshark test, clearer Surfshark error messages, darker Surfshark settings box. Removed channels that no longer work (Alfa Sport, City Channel, Vouli TV Cyprus) and dead RIK backup addresses."
 }
