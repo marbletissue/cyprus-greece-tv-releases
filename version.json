@@ -1,6 +1,6 @@
 {
- "versionCode": 15,
- "versionName": "1.14",
+ "versionCode": 16,
+ "versionName": "1.15",
  "apk": "CyprusGreeceTV.apk",
- "notes": "New orange 'region-locked' status for channels only available in Greece or Cyprus, with a prompt to connect Surfshark. Streams re-check automatically when your connection changes (e.g. VPN on/off)."
+ "notes": "New Surfshark option: region-locked channels can play through Surfshark's Greek or Cypriot servers, set up from the new Surfshark button on the home screen."
 }
