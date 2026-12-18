@@ -711,5 +711,71 @@
   "asset": "logos/makedonia_tv.png",
   "geo": true,
   "vpn": "gr"
+ },
+ {
+  "country": "gr",
+  "name": "ERT Sports 1",
+  "urls": [
+   "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports1/default/index.m3u8"
+  ],
+  "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/ert-sports-1-gr.png",
+  "asset": "",
+  "geo": true,
+  "vpn": "gr"
+ },
+ {
+  "country": "gr",
+  "name": "ERT Sports 2",
+  "urls": [
+   "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports2/default/index.m3u8"
+  ],
+  "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/ert-sports-2-gr.png",
+  "asset": "",
+  "geo": true,
+  "vpn": "gr"
+ },
+ {
+  "country": "gr",
+  "name": "ERT Sports 3",
+  "urls": [
+   "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports3/default/index.m3u8"
+  ],
+  "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/ert-sports-3-gr.png",
+  "asset": "",
+  "geo": true,
+  "vpn": "gr"
+ },
+ {
+  "country": "gr",
+  "name": "ERT Sports 4",
+  "urls": [
+   "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports4/default/index.m3u8"
+  ],
+  "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/ert-sports-4-gr.png",
+  "asset": "",
+  "geo": true,
+  "vpn": "gr"
+ },
+ {
+  "country": "gr",
+  "name": "ERT Sports 5",
+  "urls": [
+   "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports5/default/index.m3u8"
+  ],
+  "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/ert-sports-5-gr.png",
+  "asset": "",
+  "geo": true,
+  "vpn": "gr"
+ },
+ {
+  "country": "gr",
+  "name": "ERT News 2",
+  "urls": [
+   "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews2/default/index.m3u8"
+  ],
+  "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/ert-news-2-gr.png",
+  "asset": "",
+  "geo": true,
+  "vpn": "gr"
  }
 ]
