@@ -1,6 +1,6 @@
 {
- "versionCode": 24,
- "versionName": "1.23",
+ "versionCode": 25,
+ "versionName": "1.24",
  "apk": "CyprusGreeceTV.apk",
- "notes": "Every channel now plays in the app's own player, no VLC needed. Needs Fire OS 6 or newer."
+ "notes": "Security update: Guava library upgraded (CVE-2026-102554). No visible changes."
 }
