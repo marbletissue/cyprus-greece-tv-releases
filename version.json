@@ -1,6 +1,6 @@
 {
- "versionCode": 22,
- "versionName": "1.21",
+ "versionCode": 23,
+ "versionName": "1.22",
  "apk": "CyprusGreeceTV.apk",
- "notes": "⚙ VPN settings with a tick box for region-locked channels. Backs up favourites and VPN settings (allow storage access when asked). Reconnects frozen streams automatically. Channel list updates without a new app version."
+ "notes": "5 new channels: Alpha Cyprus, ERT1, ERT2 Sport, ERT3, Makedonia TV. ERT1, ERT3 and Makedonia TV play through Surfshark."
 }

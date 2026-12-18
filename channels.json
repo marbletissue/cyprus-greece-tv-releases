@@ -657,5 +657,59 @@
   ],
   "logo": "https://i.imgur.com/AmW9d6H.jpg",
   "asset": ""
+ },
+ {
+  "country": "cy",
+  "name": "Alpha Cyprus",
+  "urls": [
+   "https://l4.cloudskep.com/alphacyp/acy/playlist.m3u8"
+  ],
+  "page": "https://www.alphacyprus.com.cy/live",
+  "logo": "",
+  "asset": "logos/alpha_tv.png"
+ },
+ {
+  "country": "gr",
+  "name": "ERT1",
+  "urls": [
+   "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT1/default/index.m3u8"
+  ],
+  "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/ert1-gr.png",
+  "asset": "logos/ert1.png",
+  "geo": true,
+  "vpn": "gr"
+ },
+ {
+  "country": "gr",
+  "name": "ERT2 Sport",
+  "urls": [
+   "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT2/default/index.m3u8"
+  ],
+  "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/ert2-spor-gr.png",
+  "asset": "logos/ert2_sport.png",
+  "geo": true,
+  "vpn": "gr"
+ },
+ {
+  "country": "gr",
+  "name": "ERT3",
+  "urls": [
+   "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT3/default/index.m3u8"
+  ],
+  "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/ert3-gr.png",
+  "asset": "logos/ert3.png",
+  "geo": true,
+  "vpn": "gr"
+ },
+ {
+  "country": "gr",
+  "name": "Makedonia TV",
+  "urls": [
+   "https://mcdn.antennaplus.gr/live/media0/MAK/HLS/MAK.m3u8"
+  ],
+  "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/makedonia-tv-gr.png",
+  "asset": "logos/makedonia_tv.png",
+  "geo": true,
+  "vpn": "gr"
  }
 ]
