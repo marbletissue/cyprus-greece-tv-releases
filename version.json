@@ -1,6 +1,6 @@
 {
- "versionCode": 23,
- "versionName": "1.22",
+ "versionCode": 24,
+ "versionName": "1.23",
  "apk": "CyprusGreeceTV.apk",
- "notes": "5 new channels: Alpha Cyprus, ERT1, ERT2 Sport, ERT3, Makedonia TV. ERT1, ERT3 and Makedonia TV play through Surfshark."
+ "notes": "Every channel now plays in the app's own player, no VLC needed. Needs Fire OS 6 or newer."
 }
