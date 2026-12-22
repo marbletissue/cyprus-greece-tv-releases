@@ -199,7 +199,8 @@
   "country": "gr",
   "name": "Best TV",
   "urls": [
-   "https://push-int.siliconweb.com/bestTV/stream/playlist.m3u8"
+   "https://push-int.siliconweb.com/bestTV/stream/playlist.m3u8",
+   "https://besttv.siliconweb.com/bestTV/live_abr/playlist.m3u8"
   ],
   "logo": "https://i.imgur.com/AeeeDUc.png",
   "asset": "logos/best_tv.png",
@@ -504,7 +505,7 @@
   "name": "Hellenic Parliament TV",
   "urls": [
    "https://ert-ucdn.broadpeak-aas.com/bpk-tv/VOULITV/default/index.m3u8",
-   "https://streamer-cache.grnet.gr/parliament/parltv.sdp/master.m3u8"
+   "https://diavlos-cache.cnt.grnet.gr/parltv/webtv-1b.sdp/playlist.m3u8"
   ],
   "logo": "https://i.imgur.com/o2cvqv3.png",
   "asset": "logos/hellenic_parliament_tv.png",
@@ -514,7 +515,8 @@
   "country": "gr",
   "name": "High TV",
   "urls": [
-   "http://live.streams.ovh:1935/hightv/hightv/playlist.m3u8"
+   "http://live.streams.ovh:1935/hightv/hightv/playlist.m3u8",
+   "https://live.streams.ovh/hightv/hightv/playlist.m3u8"
   ],
   "logo": "https://i.imgur.com/8gHuwt7.png",
   "asset": "logos/high_tv.png",
@@ -573,6 +575,16 @@
  },
  {
   "country": "gr",
+  "name": "Kriti1",
+  "urls": [
+   "https://livetv.streams.ovh:8081/kriti/index.m3u8"
+  ],
+  "logo": "",
+  "asset": "",
+  "audience": "regional"
+ },
+ {
+  "country": "gr",
   "name": "Lepanto TV",
   "urls": [
    "https://fr.crystalweb.net:1936/lepantotv/lepantotv/playlist.m3u8"
@@ -580,6 +592,16 @@
   "logo": "https://static-media.streema.com/media/cache/52/5e/525e3ae49d881cb702f2d4156b3c14a3.jpg",
   "asset": "logos/lepanto_tv.png",
   "audience": "regional"
+ },
+ {
+  "country": "gr",
+  "name": "Lychnos TV",
+  "urls": [
+   "https://thor.mental-media.gr:19360/imp/imp.m3u8"
+  ],
+  "logo": "",
+  "asset": "",
+  "audience": "religious"
  },
  {
   "country": "gr",
@@ -645,9 +667,20 @@
  },
  {
   "country": "gr",
+  "name": "NS TV",
+  "urls": [
+   "https://rtmp.win:3882/live/nstv7live.m3u8"
+  ],
+  "logo": "",
+  "asset": "",
+  "audience": "general"
+ },
+ {
+  "country": "gr",
   "name": "One Channel",
   "urls": [
-   "https://onechannel.siliconweb.com/one/stream/chunks.m3u8"
+   "https://onechannel.siliconweb.com/one/stream/chunks.m3u8",
+   "https://onechannel.siliconweb.com/one/stream/chunks_dvr.m3u8"
   ],
   "logo": "https://upload.wikimedia.org/wikipedia/commons/3/37/One_Channel_Logo_2019.png",
   "asset": "",
@@ -667,7 +700,8 @@
   "country": "gr",
   "name": "Pella TV",
   "urls": [
-   "https://video.streams.ovh:1936/pellatv/pellatv/master.m3u8"
+   "https://video.streams.ovh:1936/pellatv/pellatv/master.m3u8",
+   "https://video.streams.ovh:1936/pellatv/pellatv/playlist.m3u8"
   ],
   "logo": "https://i.imgur.com/JnDXKZo.png",
   "asset": "logos/pella_tv.png",
@@ -736,6 +770,16 @@
  },
  {
   "country": "gr",
+  "name": "Star Voreiou Ellados",
+  "urls": [
+   "https://gra1.crystalweb.net:1936/star/star/playlist.m3u8"
+  ],
+  "logo": "",
+  "asset": "",
+  "audience": "regional"
+ },
+ {
+  "country": "gr",
   "name": "Syros TV1",
   "urls": [
    "https://eco.streams.ovh:1936/syrostv1/syrostv1/playlist.m3u8"
@@ -778,7 +822,8 @@
   "country": "gr",
   "name": "TRT",
   "urls": [
-   "https://av.hellasnet.tv/rst/trt/main_stream.m3u8"
+   "https://av.hellasnet.tv/rst/trt/main_stream.m3u8",
+   "https://av.hellasnet.tv/rst/trt/index.m3u8"
   ],
   "logo": "https://i.imgur.com/g0jPOcC.png",
   "asset": "logos/trt.png",
