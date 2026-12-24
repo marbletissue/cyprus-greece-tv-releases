@@ -1,6 +1,6 @@
 {
- "versionCode": 25,
- "versionName": "1.24",
+ "versionCode": 26,
+ "versionName": "1.25",
  "apk": "CyprusGreeceTV.apk",
- "notes": "Security update: Guava library upgraded (CVE-2026-102554). No visible changes."
+ "notes": "The stream now pauses after 60 minutes with no remote presses. Press play to resume."
 }
