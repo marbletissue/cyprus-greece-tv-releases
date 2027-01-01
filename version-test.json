@@ -1,6 +1,6 @@
 {
- "versionCode": 2703,
- "versionName": "1.26-test3",
+ "versionCode": 2704,
+ "versionName": "1.26-test4",
  "apk": "CyprusGreeceTV-test.apk",
- "notes": "VPN settings no longer show your saved Surfshark password. The box stays empty, and leaving it empty keeps the saved password."
+ "notes": "The Surfshark password is now typed on the app's own keypad, which hides it by default. The saved password is never shown."
 }
