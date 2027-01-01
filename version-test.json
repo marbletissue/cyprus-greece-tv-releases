@@ -1,6 +1,6 @@
 {
- "versionCode": 2702,
- "versionName": "1.26-test2",
+ "versionCode": 2703,
+ "versionName": "1.26-test3",
  "apk": "CyprusGreeceTV-test.apk",
- "notes": "The test app moves to a new package name so the Fire TV shows its TEST icon. Uninstall the old test app first."
+ "notes": "VPN settings no longer show your saved Surfshark password. The box stays empty, and leaving it empty keeps the saved password."
 }
