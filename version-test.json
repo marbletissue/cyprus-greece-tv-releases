@@ -1,0 +1,6 @@
+{
+ "versionCode": 2701,
+ "versionName": "1.26-test1",
+ "apk": "CyprusGreeceTV-test.apk",
+ "notes": "The test app now checks for new test builds by itself, on start and on Refresh, and its icon and banner are labelled TEST."
+}
