@@ -1,6 +1,6 @@
 {
- "versionCode": 2705,
- "versionName": "1.26-test5",
+ "versionCode": 2706,
+ "versionName": "1.26-test6",
  "apk": "CyprusGreeceTV-test.apk",
- "notes": "The password box uses the normal Fire TV keyboard again, so the phone app works, but it only ever shows dots. The on-screen keypad is gone."
+ "notes": "The VPN settings now explain that you need your Surfshark OpenVPN username and password, and where to find them."
 }
