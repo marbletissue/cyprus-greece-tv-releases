@@ -1,6 +1,6 @@
 {
- "versionCode": 2704,
- "versionName": "1.26-test4",
+ "versionCode": 2705,
+ "versionName": "1.26-test5",
  "apk": "CyprusGreeceTV-test.apk",
- "notes": "The Surfshark password is now typed on the app's own keypad, which hides it by default. The saved password is never shown."
+ "notes": "The password box uses the normal Fire TV keyboard again, so the phone app works, but it only ever shows dots. The on-screen keypad is gone."
 }
