@@ -1,6 +1,6 @@
 {
- "versionCode": 26,
- "versionName": "1.25",
+ "versionCode": 27,
+ "versionName": "1.26",
  "apk": "CyprusGreeceTV.apk",
- "notes": "The stream now pauses after 60 minutes with no remote presses. Press play to resume."
+ "notes": "VPN settings: your Surfshark password now only ever shows as dots, and the instructions explain you need your Surfshark OpenVPN username and password and where to find them."
 }
